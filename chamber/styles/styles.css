@@ -243,3 +243,9 @@ footer div a img {
     margin: 1rem 10px;
     grid-area: cost;
 }
+#visit-message {
+    padding: 1rem;
+    margin: 1rem 0;
+    border-radius: 5px;
+    font-weight: bold;
+}
