@@ -1,4 +1,4 @@
-@media screen and (min-width:560px) {
+@media screen and (min-width:641px) {
     header, main, footer {
         max-width: 960px;
     }
@@ -56,9 +56,18 @@
         grid-column-start: 1;
         grid-column-end: 3;
     }
+    #allplaces div {
+        grid-template-areas: 
+        "photograph name"
+        "photograph description"
+        "address cost"
+    }
+    #allplaces div img {
+        width: 300px;
+    }
 }
 
-@media screen and (min-width: 960px) {
+@media screen and (min-width: 1025px) {
     header, main, footer {
         max-width: 2000px;
     }
@@ -103,5 +112,13 @@
     }
     .forecast {
         grid-template-columns: 1fr 1fr 1fr 1fr;
+    }
+    #allplaces {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        width: 100%;
+    }
+    #allplaces div {
+        grid-template-columns: 1fr 1fr;
     }
 }
