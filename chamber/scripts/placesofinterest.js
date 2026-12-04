@@ -9,6 +9,7 @@ function displayItems(places){
         const thephoto = document.createElement("img");
         thephoto.src = `images/${place.photo_link}`;
         thephoto.alt = place.name;
+        thephoto.setAttribute("loading", "lazy");
         thecard.appendChild(thephoto);
         //the title element
         const thetitle = document.createElement("h2");
