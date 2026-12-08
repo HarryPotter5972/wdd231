@@ -1,107 +1,50 @@
-@media screen and (min-width:560px) {
-    header, main, footer {
-        max-width: 960px;
-    }
-    header {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-    }
-    .res-grid, div {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-    }
-    #hamburgerMenu {
-        display:block;
-        font-size: 1.5rem;
-        font-weight: 700;
-        text-decoration: none;
-        padding: .5rem .75rem;
-        background-color: black;
-        color: white;
-    }
-    #hamburgerMenu::before{
-        content: "Menu";
-    }
-    #hamburgerMenu.show::before{
-        content: "Close";
-    }
-    nav{
-        display: grid;
-        grid-template-columns: 1fr 1fr 1fr;
-    }
-    .navbar, .classFilters {
-        display: flex;
-    }
-    .navbar ul, .classFilters ul {
-        display: flex;
-        justify-content: flex-end;
-        flex-direction: row;
-    }
-    
-    .classFilters ul {
-        flex: 1;
-    }
-
-    .classFilters li {
-        border: 3px solid white;
-        justify-content: space-between;
-        flex: 1;
-        display: flex;
-    }
-    .navbar a, .classFilters a {
-        text-align: center;
-    }
-    .courses {
-        grid-column-start: 1;
-        grid-column-end: 3;
-    }
-}
-
-@media screen and (min-width: 960px) {
+@media screen and (min-width:641px) {
     header, main, footer {
         max-width: 2000px;
     }
     header{
         display: flex;
-        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
     }
-    .navbar, .classFilters {
-        display: flex;
-        flex-direction: row;
-    }
-    .navbar li, .classFilters li {
+    #all {
         display: block;
     }
-    .res-grid, div {
+    .split {
+        display: flex;
+        flex-direction: row;
+        text-align: center;
+    }
+    .split li, .navbar li {
+        display: flex;
+        flex: 1 1 100%;
+    }
+    .split a, .navbar a {
+        text-align: center;
+    }
+    .navbar {
+        flex-direction: row;
+        justify-content: flex-end;
+    }
+    .allSplits {
         display: grid;
         grid-template-columns: 1fr 1fr 1fr;
     }
-    #hamburgerMenu {
-        display: none;
-    }
-    section {
-        border: 2px solid black;
-        padding: 4px;
-        display: flex;
-        flex-direction: column;
-        justify-content: center;
-    }
-    .hero-banner .hero-img {
-        width: 50rem;
-    }
-    div form {
-        grid-column: 1/3;
-        grid-row: 1/5;
-    }
-    #firstName, #lastName, #organization, #email, #mobilePhone {
-        min-width: 325px;
-
-    }
-    .sectionDiv{
+    .allSplits section {
         display: block;
     }
-    .forecast {
-        grid-template-columns: 1fr 1fr 1fr 1fr;
+    .singleTimeline {
+        grid-template-columns: 1fr;
+    }
+    .singleTimeline section {
+        display: flex;
+    }
+    #UnifiedTimeline section, #timelineContent section{
+    grid-template-areas:
+    "title image",
+    "body image";
+    }
+    #unifiedTimeline section img, #timelineContent section img {
+        width: 300px;
     }
 }
