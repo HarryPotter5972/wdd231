@@ -261,15 +261,6 @@ function successTimeline() {
     
 }
 
-
-
-function wildEra() {
-    const wild = historicalEvents.filter(historicalEvent => historicalEvent.timeline.includes("Era of the Wild"));
-    wild.forEach(historicalEvent => {
-        let section = filter(historicalEvent);
-        document.querySelector(".botwTotk").appendChild(section);
-    })
-}
 function filter(historicalEvent) {
     let eventSection = document.createElement("section");
     let heading = document.createElement("h2");

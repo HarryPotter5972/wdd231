@@ -29,13 +29,16 @@ nav {
     display: flex;
     flex-direction: column;
 }
+p {
+    padding: 5px;
+}
 
 .dragon {
     background-color: white;
     display: grid;
     grid-template-columns: 1fr 1fr;
 }
-.unifiedTimeline section , .singleTimeline section, .botwTotk section {
+.unifiedTimeline section , .singleTimeline section{
     border-bottom: 5px solid red;
 }
 .split {
@@ -92,14 +95,19 @@ h1, h2 {
     background-color: green;
 }
 #UnifiedTimeline section, #timelineContent section{
-    display: block;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+    "title image"
+    "body image";
+    width: 90%;
 }
 #unifiedTimeline section h2, #timelineContent section h2 {
     margin: 1rem 10px;
     grid-area: title;
 }
 #unifiedTimeline section img, #timelineContent section img {
-    width: 90%;
+    width: 100%;
     height: auto;
     display: block;
     grid-area: image;

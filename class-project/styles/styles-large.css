@@ -26,19 +26,9 @@
         flex-direction: row;
         justify-content: flex-end;
     }
-    .allSplits {
-        display: grid;
-        grid-template-columns: 1fr 1fr 1fr;
-    }
-    .allSplits section {
-        display: block;
-    }
-    .singleTimeline {
-        grid-template-columns: 1fr;
-    }
-    .singleTimeline section {
-        display: flex;
-    }
+    
+    
+
     #UnifiedTimeline section, #timelineContent section{
     grid-template-areas:
     "title image",
