@@ -1,0 +1,138 @@
+{
+    "games": [
+        {
+            "title": "The Legend of Zelda: Skyward Sword",
+            "publisher": "Nintendo",
+            "year": 2011,
+            "description": "Establishes the origins of the Master Sword, Hylia, and the conflict with Demise.",
+            "relevance": "Establishes the ancient history of Hyrule and provides evidence for temporal anomalies."
+        },
+        {
+            "title": "The Legend of Zelda: The Minish Cap",
+            "publisher": "Nintendo",
+            "year": 2004,
+            "description": "Introduces the Minish, Vaati, and the creation of the Four Sword.",
+            "relevance": "The alternate game-over sequence provides the basis for the proposed Downfall Timeline split."
+        },
+        {
+            "title": "The Legend of Zelda: Ocarina of Time",
+            "publisher": "Nintendo",
+            "year": 1998,
+            "description": "Follows the Hero of Time in his conflict against Ganondorf.",
+            "relevance": "Establishes the events responsible for the Child and Adult Timeline split."
+        },
+        {
+            "title": "The Legend of Zelda: Twilight Princess",
+            "publisher": "Nintendo",
+            "year": 2006,
+            "description": "Features the Sacred Grove, Temple of Time, and Ganondorf's failed execution.",
+            "relevance": "Provides evidence for the proposed Temple of Time causal loop and the relocation of Hyrule Castle."
+        },
+        {
+            "title": "The Legend of Zelda: A Link to the Past and Four Swords",
+            "publisher": "Nintendo",
+            "year": 2002,
+            "description": "The Game Boy Advance release includes the Palace of the Four Sword.",
+            "relevance": "Supports the proposed connection between Four Swords Adventures and A Link to the Past."
+        },
+        {
+            "title": "The Legend of Zelda: Tears of the Kingdom",
+            "publisher": "Nintendo",
+            "year": 2023,
+            "description": "Explores Hyrule's founding, the Imprisoning War, and Zelda's journey into the past.",
+            "relevance": "Provides evidence for a causal loop connecting Hyrule's founding to the modern era."
+        },
+        {
+            "title": "Hyrule Warriors",
+            "publisher": "Nintendo and Koei Tecmo",
+            "year": 2014,
+            "description": "Features a conflict involving characters and locations from different historical eras.",
+            "relevance": "Supports the proposed placement following Twilight Princess in the Child Timeline."
+        },
+        {
+            "title": "Hyrule Warriors: Age of Calamity",
+            "publisher": "Nintendo and Koei Tecmo",
+            "year": 2020,
+            "description": "Explores an alternate outcome of the Great Calamity.",
+            "relevance": "Establishes an additional timeline branch before Breath of the Wild."
+        },
+        {
+            "title": "Hyrule Warriors: Age of Imprisonment",
+            "publisher": "Nintendo and Koei Tecmo",
+            "year": 2025,
+            "description": "Explores the events surrounding Hyrule's founding and the Imprisoning War.",
+            "relevance": "Supports the proposed placement of Hyrule's founding before The Minish Cap."
+        }
+    ],
+    "books": [
+        {
+            "title": "The Legend of Zelda: Hyrule Historia",
+            "publisher": "Dark Horse Comics",
+            "year": 2013,
+            "description": "Documents the officially published Zelda timeline.",
+            "relevance": "Provides a baseline for comparing the official and alternative timelines."
+        },
+        {
+            "title": "The Legend of Zelda: Encyclopedia",
+            "publisher": "Dark Horse Comics",
+            "year": 2018,
+            "description": "Provides information about characters, locations, items, and historical events.",
+            "relevance": "Provides additional context for historical and geographical connections."
+        },
+        {
+            "title": "The Legend of Zelda: Breath of the Wild - Creating a Champion",
+            "publisher": "Dark Horse Comics",
+            "year": 2018,
+            "description": "Explores the development, history, and geography of Breath of the Wild.",
+            "relevance": "Provides historical and geographical context for modern Hyrule."
+        }
+    ],
+    "websites": [
+        {
+            "title": "Official Legend of Zelda Website",
+            "publisher": "Nintendo",
+            "url": "https://www.zelda.com/",
+            "description": "Official information about The Legend of Zelda franchise."
+        },
+        {
+            "title": "Zelda Wiki",
+            "publisher": "Zelda Wiki Contributors",
+            "url": "https://zeldawiki.wiki/",
+            "description": "Community-maintained encyclopedia documenting Zelda lore."
+        },
+        {
+            "title": "Zelda Dungeon Wiki",
+            "publisher": "Zelda Dungeon",
+            "url": "https://www.zeldadungeon.net/wiki/",
+            "description": "Additional information about Zelda games, locations, and characters."
+        }
+    ],
+    "images": [],
+    "theories": [
+        {
+            "title": "The Minish Cap Timeline Split",
+            "author": "Brandon Baggaley",
+            "description": "The Downfall Timeline originates from Vaati's victory in The Minish Cap instead of Link's defeat in Ocarina of Time."
+        },
+        {
+            "title": "The Temple of Time Causal Loop",
+            "author": "Brandon Baggaley",
+            "description": "Twilight Princess Link travels to a period before the Ocarina of Time timeline split, creating a causal loop."
+        },
+        {
+            "title": "The Founding of Hyrule",
+            "author": "Brandon Baggaley",
+            "description": "The founding of Hyrule by Rauru and Sonia occurs between Skyward Sword and The Minish Cap."
+        },
+        {
+            "title": "The Relocation of Hyrule Castle",
+            "author": "Brandon Baggaley",
+            "description": "Hyrule Castle changes locations throughout Hyrule's history, explaining geographical differences between games."
+        },
+        {
+            "title": "Hyrule Warriors Timeline Placement",
+            "author": "Brandon Baggaley",
+            "description": "The main events of Hyrule Warriors occur after Twilight Princess, while its Wind Waker epilogue takes place between The Wind Waker and Phantom Hourglass in the Adult Timeline."
+        }
+    ]
+}

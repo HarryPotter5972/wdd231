@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en-US">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>Feedback Confirmation | FanTimeline.net</title>
+
+        <meta name="description"
+              content="Review your submitted Zelda timeline feedback on FanTimeline.net.">
+
+        <meta name="author" content="Brandon Baggaley">
+
+        <!-- Social media metadata -->
+        <meta property="og:title" content="Feedback Confirmation">
+        <meta property="og:description"
+              content="Review your Zelda timeline survey responses.">
+        <meta property="og:type" content="website">
+
+        <!-- Website favicon -->
+        <link rel="icon" href="images/triforce.ico">
+
+        <!-- Stylesheets -->
+        <link rel="stylesheet" href="styles/styles.css">
+        <link rel="stylesheet" href="styles/styles-large.css">
+
+        <!-- Google Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Eagle+Lake&display=swap"
+              rel="stylesheet">
+
+        <!-- JavaScript module -->
+        <script type="module" src="scripts/feedback.js"></script>
+    </head>
+
+    <body>
+        <header>
+            <p class="siteName">FanTimeline.net</p>
+
+            <button id="hamburgerMenu"
+                    type="button"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false"
+                    aria-controls="mainNavigation">
+                ☰
+            </button>
+
+            <nav>
+                <ul class="navbar" id="mainNavigation">
+                    <li><a href="index.html">Timeline</a></li>
+                    <li><a href="sources.html">Sources</a></li>
+                    <li><a href="feedback.html">Feedback</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <h1>Thank You for Your Feedback!</h1>
+
+            <p>
+                Review your responses concerning the Zelda timeline
+                and the theories presented on FanTimeline.net.
+            </p>
+
+            <!-- JavaScript generates the submitted form results. -->
+            <section id="formResults" aria-labelledby="resultsTitle">
+                <h2 id="resultsTitle">Your Responses</h2>
+
+                <dl id="submittedData"></dl>
+            </section>
+
+            <nav class="returnNavigation" aria-label="Feedback navigation">
+                <a href="index.html">Return to Timeline</a>
+                <a href="feedback.html">Complete Another Survey</a>
+            </nav>
+        </main>
+
+        <footer>
+            <p>
+                © <span id="currentyear"></span> |
+                Brandon Baggaley | Riverton, UT USA
+            </p>
+
+            <p id="lastModified"></p>
+        </footer>
+    </body>
+</html>

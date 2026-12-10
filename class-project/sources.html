@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sources and references supporting an alternative Legend of Zelda timeline.">
+
+    <title>Zelda Timeline | Sources</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Eagle+Lake&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/styles.css">
+    <link rel="stylesheet" href="styles/styles-large.css">
+
+    <script src="scripts/sources.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>The Legend of Zelda Timeline</h1>
+
+        <button id="hamburgerMenu"
+                aria-label="Toggle navigation"
+                aria-expanded="false"
+                aria-controls="navigation">
+        </button>
+
+        <nav>
+            <ul class="navbar" id="navigation">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="sources.html" aria-current="page">Sources</a></li>
+                <li><a href="form.html">Feedback</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="sourcesPage">
+        <h2>Sources and References</h2>
+
+        <p>
+            This page contains the sources and references used
+            to develop my alternative interpretation of
+            The Legend of Zelda timeline.
+        </p>
+
+        <p>
+            Although this timeline uses evidence from official
+            games and publications, some timeline placements
+            represent original theories rather than officially
+            confirmed events.
+        </p>
+
+        <section class="sourceSection">
+            <h2>Primary Sources: Video Games</h2>
+            <div id="gameSources" class="sourceGrid"></div>
+        </section>
+
+        <section class="sourceSection">
+            <h2>Official Reference Books</h2>
+            <div id="bookSources" class="sourceGrid"></div>
+        </section>
+
+        <section class="sourceSection">
+            <h2>Online Resources</h2>
+            <div id="webSources" class="sourceGrid"></div>
+        </section>
+
+        <section class="sourceSection">
+            <h2>Image Credits</h2>
+            <div id="imageSources" class="sourceGrid"></div>
+        </section>
+
+        <section class="sourceSection">
+            <h2>Original Timeline Theories</h2>
+            <div id="theorySources" class="sourceGrid"></div>
+        </section>
+
+        <p id="sourceError" role="status"></p>
+
+        <section class="disclaimer">
+            <h2>Disclaimer</h2>
+            <p>
+                This website is an unofficial fan project.
+                The Legend of Zelda and its associated characters,
+                games, and artwork belong to their respective
+                copyright holders. This website is not affiliated
+                with or endorsed by Nintendo.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>
+            &copy; <span id="currentYear"></span>
+            Brandon Baggaley
+        </p>
+
+        <p>
+            Last Modified: <span id="lastModified"></span>
+        </p>
+    </footer>
+</body>
+</html>

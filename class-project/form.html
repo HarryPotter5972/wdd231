@@ -1,0 +1,267 @@
+
+<!DOCTYPE html>
+<html lang="en-US">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>Zelda Timeline Feedback | FanTimeline.net</title>
+
+        <meta name="description" content="Share your opinions about the Zelda timeline and the alternative timeline theory presented on FanTimeline.net.">
+        <meta name="author" content="Brandon Baggaley">
+
+        <!-- Social media metadata -->
+        <meta property="og:title" content="Zelda Timeline Feedback">
+        <meta property="og:description"
+              content="Share your thoughts about the history and timeline of The Legend of Zelda.">
+        <meta property="og:type" content="website">
+
+        <!-- Website favicon -->
+        <link rel="icon" href="images/triforce.ico">
+
+        <!-- Stylesheets -->
+        <link rel="stylesheet" href="styles/styles.css">
+        <link rel="stylesheet" href="styles/styles-large.css">
+
+        <!-- Google Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Eagle+Lake&display=swap"
+              rel="stylesheet">
+
+        <!-- JavaScript module -->
+        <script type="module" src="scripts/feedback.js"></script>
+    </head>
+
+    <body>
+        <header>
+            <p class="siteName">FanTimeline.net</p>
+
+
+            <button id="hamburgerMenu"></button>
+            <nav>
+                <ul class="navbar">
+                    <li><a href="index.html">Timeline</a></li>
+                    <li><a href="sources.html">Sources</a></li>
+                    <li>
+                        <a href="feedback.html" aria-current="page">
+                            Feedback
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <h1>Zelda Timeline Feedback</h1>
+
+            <p>
+                Share your thoughts about the Zelda timeline and
+                the alternative timeline theory presented on this
+                website.
+            </p>
+
+            <p>Fields marked with an asterisk (*) are required.</p>
+
+            <!-- Timeline feedback form -->
+            <form id="feedbackForm"
+                  method="get"
+                  action="thankyou.html">
+
+                <!-- Visitor information -->
+                <fieldset>
+                    <legend>Visitor Information</legend>
+
+                    <label for="displayName">
+                        Display Name *
+                    </label>
+
+                    <input type="text"
+                           id="displayName"
+                           name="displayName"
+                           autocomplete="nickname"
+                           maxlength="50"
+                           required>
+
+                    <label for="knowledge">
+                        Familiarity with Zelda Lore *
+                    </label>
+
+                    <select id="knowledge"
+                            name="knowledge"
+                            required>
+
+                        <option value="">Select your experience</option>
+                        <option value="Beginner">Beginner</option>
+                        <option value="Somewhat familiar">
+                            Somewhat familiar
+                        </option>
+                        <option value="Experienced">Experienced</option>
+                        <option value="Very knowledgeable">
+                            Very knowledgeable
+                        </option>
+                    </select>
+                </fieldset>
+
+                <!-- Favorite timeline -->
+                <fieldset>
+                    <legend>Favorite Timeline *</legend>
+
+                    <label>
+                        <input type="radio"
+                               name="favoriteTimeline"
+                               value="Unified Timeline"
+                               required>
+                        Unified Timeline
+                    </label>
+
+                    <label>
+                        <input type="radio"
+                               name="favoriteTimeline"
+                               value="Downfall Timeline">
+                        Downfall Timeline
+                    </label>
+
+                    <label>
+                        <input type="radio"
+                               name="favoriteTimeline"
+                               value="Child Timeline">
+                        Child Timeline
+                    </label>
+
+                    <label>
+                        <input type="radio"
+                               name="favoriteTimeline"
+                               value="Adult Timeline">
+                        Adult Timeline
+                    </label>
+                </fieldset>
+
+                <!-- Minish Cap timeline theory -->
+                <fieldset>
+                    <legend>The Minish Cap Timeline Theory *</legend>
+
+                    <p>
+                        Do you agree that the Downfall Timeline
+                        splits from The Minish Cap rather than
+                        Ocarina of Time?
+                    </p>
+
+                    <label>
+                        <input type="radio"
+                               name="agreement"
+                               value="Yes"
+                               required>
+                        Yes
+                    </label>
+
+                    <label>
+                        <input type="radio"
+                               name="agreement"
+                               value="No">
+                        No
+                    </label>
+
+                    <label>
+                        <input type="radio"
+                               name="agreement"
+                               value="Undecided">
+                        Undecided
+                    </label>
+                </fieldset>
+
+                <!-- Supporting evidence -->
+                <fieldset>
+                    <legend>Supporting Games</legend>
+
+                    <p>
+                        Which games do you believe provide the
+                        strongest evidence concerning the Zelda
+                        timeline? Select all that apply.
+                    </p>
+
+                    <label>
+                        <input type="checkbox"
+                               name="supportingGames"
+                               value="Skyward Sword">
+                        Skyward Sword
+                    </label>
+
+                    <label>
+                        <input type="checkbox"
+                               name="supportingGames"
+                               value="The Minish Cap">
+                        The Minish Cap
+                    </label>
+
+                    <label>
+                        <input type="checkbox"
+                               name="supportingGames"
+                               value="Ocarina of Time">
+                        Ocarina of Time
+                    </label>
+
+                    <label>
+                        <input type="checkbox"
+                               name="supportingGames"
+                               value="Twilight Princess">
+                        Twilight Princess
+                    </label>
+
+                    <label>
+                        <input type="checkbox"
+                               name="supportingGames"
+                               value="A Link to the Past">
+                        A Link to the Past
+                    </label>
+
+                    <label>
+                        <input type="checkbox"
+                               name="supportingGames"
+                               value="Tears of the Kingdom">
+                        Tears of the Kingdom
+                    </label>
+                </fieldset>
+
+                <!-- Written feedback -->
+                <fieldset>
+                    <legend>Additional Feedback</legend>
+
+                    <label for="comments">
+                        Share your thoughts about the timeline.
+                    </label>
+
+                    <textarea id="comments"
+                              name="comments"
+                              rows="6"
+                              maxlength="500"
+                              aria-describedby="characterCount"></textarea>
+
+                    <p id="characterCount">0 / 500 characters</p>
+                </fieldset>
+
+                <!-- Automatically populated submission timestamp -->
+                <input type="hidden"
+                       id="timestamp"
+                       name="timestamp">
+
+                <p class="formNotice">
+                    This demonstration displays your responses on
+                    a confirmation page. Please do not include
+                    private or sensitive information.
+                </p>
+
+                <button type="submit">Submit Feedback</button>
+            </form>
+        </main>
+
+        <footer>
+            <p>
+                © <span id="currentyear"></span> |
+                Brandon Baggaley | Riverton, UT USA
+            </p>
+
+            <p id="lastModified"></p>
+        </footer>
+    </body>
+</html>

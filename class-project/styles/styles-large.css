@@ -15,6 +15,10 @@
         flex-direction: row;
         text-align: center;
     }
+    #hamburgerMenu{
+        display: none;
+    }
+    
     .split li, .navbar li {
         display: flex;
         flex: 1 1 100%;
@@ -27,14 +31,21 @@
         justify-content: flex-end;
     }
     
-    
 
-    #UnifiedTimeline section, #timelineContent section{
-    grid-template-areas:
-    "title image",
-    "body image";
+    #unifiedTimeline section, #timelineSplits section{
+        display: flex;
+        flex-direction: column;
     }
-    #unifiedTimeline section img, #timelineContent section img {
+    #unifiedTimeline section img, #timelineSplits section img {
         width: 300px;
+        float: right;
+    }
+    #unifiedTimeline section p, #timelineSplits section p {
+        margin: 1rem 10px;
+        flex: 1 1 100%;
+        
+    }
+    #timelineSplits {
+        top: 339%
     }
 }

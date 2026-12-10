@@ -9,6 +9,10 @@
         <link rel="stylesheet" href="styles/styles.css">
         <link rel="stylesheet" href="styles/styles-large.css">
         <script src="scripts/final-project.js" defer></script>
+         <meta property="og:title" content="FanTimeline.net">
+        <meta property="og:description" content="My theoretical Zelda Timeline based off of evidence from the Zelda games themselves.">
+        <meta property="og:url" content="https://harrypotter5972.github.io/wdd231/class-project/final-project.html">
+        <meta property="og:image" content="https://harrypotter5972.github.io/wdd231/class-project/images/skyward-link.jpg">
         <link rel="shortcut icon" href="images/Triforce.ico">
         <link rel="icon" href="images/Triforce.ico">
         <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -18,30 +22,39 @@
     <body>
         <header>
             <h1>FanTimeline.net</h1>
+            <button id="hamburgerMenu"></button>
             <nav>
                 <ul class="navbar">
-                    <li><a href="">Home</a></li>
-                    <li><a href="siteplan.html">Planning Site</a></li>
+                    <li><a href="index.html" aria-current="page">Home</a></li>
+                    <li><a href="sources.html">Sources</a></li>
+                    <li><a href="form.html">Feedback</a></li>
                 </ul>
             </nav>
         </header>
         <main>
-            <div class="unifiedTimeline"></div>
+            <p>This is how I think the Zelda timeline should be organized based off of evidence from the Zelda games themselves.</p>
+            <div id="unifiedTimeline"></div>
             <nav>
                 <ul class="split">
                     <li><a href="" id="downfallTimeline">Downfall Timeline</a></li>
                     <li><a href="" id="successTimeline">Success Timeline</a></li>
                 </ul>
             </nav>
-            <div id="timelineSplits"></div>           
+            <div id="timelineSplits"></div>
+            
         </main>
         <footer>
             <p>©️<span id="currentyear"></span> | Brandon Baggaley | Riverton, UT USA</p>
             <p id="lastModified"></p>
-            <p class="numDisplayAll"></p>
-            <p class="numDisplayDownfall"></p>
-            <p class="numDisplayChild"></p>
-            <p class="numDisplayAdult"></p>
+            <button id="openStatistics" type="button">Statistics</button>
+            <dialog id="timelineStatistics">
+                <button id="closeTimelineStatistics">Close</button>
+                <h2>Timeline Statistics</h2>
+                <p class="numDisplayAll"></p>
+                <p class="numDisplayDownfall"></p>
+                <p class="numDisplayChild"></p>
+                <p class="numDisplayAdult"></p>
+            </dialog>
         </footer>
     </body>
 </html>
